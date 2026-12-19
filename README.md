@@ -1,4 +1,4 @@
-# Canon LiDE 25
+# Canon CanoScan LiDE 25
 Software mirror for Canon CanoScan LiDE 25 scanner.
 > It was made to preserve the software for an obsolete, yet completely functional scanner.
 > I am not an author of any drivers provided there. Their original version can be downloaded from official Canon website, for now at least.
