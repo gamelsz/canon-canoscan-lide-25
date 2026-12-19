@@ -1,0 +1,25 @@
+====================================================
+					Microsoft Windows
+====================================================
+
+Following folder contains:
+
+ScanGear CS - This is a software that allows 
+your computer to communicate with the scanner. 
+Supported Windows: ME, 2000, XP (32bit),
+Vista (32/64bit), 7 (32/64bit)
+
+CanoScan Toolbox - This is a software utility which 
+will help make using your scanner easier. 
+Supported Windows: ME, 2000, XP (32/64bit),
+Vista (32/64bit), 7 (32/64bit)
+
+Deldrv - Deldrv is a utility to delete ScanGear 
+plug-in driver for Windows.  
+Supported Windows: 2000, ME, XP (all 32bit)
+
+====================================================
+Software contained is the newest version publically
+available through official Canon distribution.
+====================================================
+Prepared by: gamelsz
