@@ -1,0 +1,24 @@
+====================================================
+						Mac OS X 
+====================================================
+
+Following folder contains:
+
+ScanGear CS - This is a software that allows 
+your computer to communicate with the scanner. 
+Supported OS X: 10.2 (Jaguar) - 10.6 (S. Leopard)
+
+CanoScan Toolbox - This is a software utility which 
+will help make using your scanner easier. 
+Supported OS X: 10.1 (Puma) - 10.6 (S. Leopard)
+
+Deldrv - Deldrv app for Macintosh OS X is a utility 
+program to uninstall ScanGear for Macintosh OS X's 
+configuration files and registry information. 
+Supported OS X: 10.1 (Puma) - 10.6 (S. Leopard)
+
+====================================================
+Software contained is the newest version publically
+available through official Canon distribution.
+====================================================
+Prepared by: gamelsz
