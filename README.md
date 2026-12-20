@@ -5,7 +5,9 @@ Software mirror for Canon CanoScan LiDE 25 scanner.
 
 ## Requirements:
 Technical specification of the device can be read in the included manual `.pdf` file. 
-The most important part is you have to be aware of is connection with PC. Scanner doesn't use external power connector, so its only way of connection with computer is through <ins>USB Type B standard plug</ins> (the almost square-like one).
+The most important part is you have to be aware of is connection with PC. Scanner doesn't use external power connector, so its only way of connection with computer is through <ins>USB Type B standard plug</ins> (the almost square-like one). 
+
+Make sure the cable is **short and decent quality** (preferably no longer than 20cm/8"). Those scanners are known to pack weird communication issues and it is better to avoid them that way. If your cable is too short, simple USB Male to USB Female connectors are a viable option not causing connections issues. Take this paragraph with a grain of salt, because I have to officially confirm the technical issue.
 
 # Installation Guides:
 The following software will be referred as: 
@@ -51,7 +53,7 @@ Software mentioned in `[USER_GUIDE].pdf`: [ArcSoft Photo Studio 5.5 (Internet Ar
 
 
 ## Credits:
-**Last update:** December 19, 2026
+**Last update:** December 21, 2026
 
 **Created by:** gamelsz
 
